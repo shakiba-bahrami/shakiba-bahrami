@@ -49,6 +49,15 @@ I enjoy turning designs into functional interfaces and improving my skills throu
 #### Torino — Online Tour Booking Platform
 
 A responsive travel booking platform built with Next.js and React, featuring a complete tour discovery and booking experience.
+<p align="center">
+  <a href="https://github.com/shakiba-bahrami/torino">
+    <img
+      src="https://raw.githubusercontent.com/shakiba-bahrami/torino/main/public/screenshots/torino-showcase.png"
+      alt="Torino Project Showcase"
+      width="100%"
+    />
+  </a>
+</p>
 
 **Key Features:**
 - OTP-based user authentication
