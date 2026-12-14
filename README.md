@@ -2,9 +2,11 @@
 
 ### Frontend Developer | React & Next.js
 
-I'm a frontend developer focused on building modern, responsive, and user-friendly web applications.
+I'm a Frontend Developer focused on building modern, responsive, and user-friendly web applications with React and Next.js.
 
-I enjoy turning designs into functional interfaces and improving my skills through real-world projects.
+My interests include UI/UX, AI-assisted development, and turning creative ideas into functional digital experiences.
+
+Currently exploring TypeScript and expanding my knowledge of full-stack development.
 
 ---
 
