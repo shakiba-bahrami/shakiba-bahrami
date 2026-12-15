@@ -11,14 +11,17 @@ Currently exploring TypeScript and expanding my knowledge of full-stack developm
 
 ---
 
+
 ### 🚀 Featured Projects
 
 #### Torino — Online Tour Booking Platform
 
 A responsive travel booking platform built with Next.js and React, featuring tour discovery, authentication, and booking functionality.
 
+**[Live Demo](https://shakiba-bahrami.github.io/torino/) | [Source Code](https://github.com/shakiba-bahrami/torino)**
+
 <p align="center">
-  <a href="https://github.com/shakiba-bahrami/torino">
+  <a href="https://shakiba-bahrami.github.io/torino/">
     <img
       src="https://raw.githubusercontent.com/shakiba-bahrami/torino/main/public/screenshots/torino-showcase.png"
       alt="Torino Project Showcase Mockup"
@@ -29,14 +32,19 @@ A responsive travel booking platform built with Next.js and React, featuring tou
 
 **Key Features:**
 
-- OTP-based user authentication
-- Tour browsing and detailed tour pages
+- OTP-based authentication flow with Axios interceptors
+- Tour browsing, search, and detailed tour pages
 - Shopping basket and booking flow
 - User profile and account management
 - Tour history and transaction records
 - Responsive RTL interface
 
-[View Project & Source Code](https://github.com/shakiba-bahrami/torino)
+**Demo Credentials:**
+
+- Mobile: `09120000000`
+- OTP: `123456`
+
+The live demo uses a simulated API, synthetic data, and browser local storage. No real bookings, payments, or SMS messages are processed.
 
 ---
 
